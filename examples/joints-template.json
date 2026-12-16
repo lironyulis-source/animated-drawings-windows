@@ -1,0 +1,19 @@
+{
+  "_comment": "Pixel coordinates in the SOURCE image (x to the right, y down). Replace every [0, 0]. 'left'/'right' = the CHARACTER's own side (the character's right is on the viewer's left when it faces you). Parents: root->none, hip->root, torso->hip, neck->torso, right_shoulder->torso, right_elbow->right_shoulder, right_hand->right_elbow, left_shoulder->torso, left_elbow->left_shoulder, left_hand->left_elbow, right_hip->root, right_knee->right_hip, right_foot->right_knee, left_hip->root, left_knee->left_hip, left_foot->left_knee. Keys starting with an underscore are ignored.",
+  "root": [0, 0],
+  "hip": [0, 0],
+  "torso": [0, 0],
+  "neck": [0, 0],
+  "right_shoulder": [0, 0],
+  "right_elbow": [0, 0],
+  "right_hand": [0, 0],
+  "left_shoulder": [0, 0],
+  "left_elbow": [0, 0],
+  "left_hand": [0, 0],
+  "right_hip": [0, 0],
+  "right_knee": [0, 0],
+  "right_foot": [0, 0],
+  "left_hip": [0, 0],
+  "left_knee": [0, 0],
+  "left_foot": [0, 0]
+}

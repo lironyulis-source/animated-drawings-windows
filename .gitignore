@@ -1,0 +1,18 @@
+# local install and Python environments
+animdraw/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# render and compose outputs
+*.mp4
+*.gif
+*.png
+*.mvc.yaml
+frames/
+frames_*/
+out/
+
+# keep the example joint template
+!examples/*.json
